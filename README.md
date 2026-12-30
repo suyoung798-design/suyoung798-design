@@ -1,38 +1,22 @@
-# AI 커넥터 김수영
+# AI 커넥터 김수영 | AI Connector Su Young Kim
 
-**AI 전문 강사 · 에이아이(AI) 디지털 커넥트 연구소 대표**
+AI&디지털커넥트연구소 대표 · AI 전문 강사 · AI교육투데이 기자
 
-> **AI로 사람과 일을 연결합니다.**<br>
-> 현장에서 바로 쓰는 AI를 가르칩니다.
+기업·공공기관·교육기관·소상공인 대상 실습 중심 AI 교육을 진행합니다.
 
-공공기관·기업·대학·평생교육 현장에서 **AI 업무 전환(AX)**, **소상공인 AI 마케팅·GEO**, **AI 콘텐츠 제작**, **AI 윤리**, **바이브코딩**을 실습 중심으로 가르칩니다.
-화면 시연에 머무르지 않고, 수강생이 직접 손으로 만들어 보는 실습을 중심에 두어 수업이 끝나면 바로 쓸 수 있는 결과물이 남도록 설계합니다.
+## 주요 전문 분야
 
-`AI Trainer` `AI Agent` `AX` `GEO` `Vibe Coding` `AI Ethics`
+- AI Agent & Workflow Automation
+- AX (AI Transformation)
+- Vibe Coding & Web App Development
+- GEO & AEO Marketing
+- AI Ethics & Digital Literacy
 
-[🌐 공식 홈페이지](https://suyoung798-design.github.io/suyoung-apps/homepage/) · [🎓 강의 프로그램](https://suyoung798-design.github.io/suyoung-apps/homepage/#programs) · [📩 강의 문의](https://suyoung798-design.github.io/suyoung-apps/homepage/inquiry.html)
+이곳에서는 직접 제작한 업무용 웹앱, AI 교육 실습 예제, 프롬프트 및 업무자동화 자료를 공개합니다.
+
+공식 홈페이지: https://suyoung798-design.github.io/suyoung-apps/homepage/
 
 ---
-
-## 👤 주요 직함
-
-- **에이아이(AI) 디지털 커넥트 연구소** 대표
-- **디지털융합교육원** 지도교수 · 선임연구원
-- **한국AI윤리교육실천위원회** 용산구 지부장
-- **AI교육투데이** 기자
-
-## 🎯 핵심 전문 분야
-
-| # | 분야 | 수업 내용 | 강의계획서 |
-|:---:|---|---|---|
-| 1 | **AI 업무 전환(AX) · AI 에이전트** | 반복 업무를 진단하고 AI 에이전트를 활용해 일하는 방식을 개선합니다. | [보기](https://suyoung798-design.github.io/suyoung-apps/homepage/course-01.html) |
-| 2 | **소상공인 AI 컨설팅 · SNS 마케팅** | AI 검색 최적화(GEO)까지 포함해 고객과 AI 검색이 찾기 쉬운 매장 정보를 만듭니다. | [보기](https://suyoung798-design.github.io/suyoung-apps/homepage/course-02.html) |
-| 3 | **바이브코딩 · AI 도구 만들기** | 일상 언어로 필요한 기능을 설명하고 직접 쓸 수 있는 웹앱을 구현합니다. | [보기](https://suyoung798-design.github.io/suyoung-apps/homepage/course-03.html) |
-| 4 | **AI 이미지 · 영상 · 숏폼 제작** | 한 가지 홍보 주제를 이미지와 영상으로 확장하고 채널별 반응을 분석합니다. | [보기](https://suyoung798-design.github.io/suyoung-apps/homepage/course-04.html) |
-| 5 | **AI 윤리 · 저작권 · 팩트체크** | AI 답변의 근거를 확인하고 현장에서 책임 있게 활용하는 판단 기준을 세웁니다. | [보기](https://suyoung798-design.github.io/suyoung-apps/homepage/course-05.html) |
-| 6 | **AI 강사 양성 과정** | 학습자의 수준에 맞는 AI 수업을 기획하고 시연과 피드백으로 완성합니다. | [보기](https://suyoung798-design.github.io/suyoung-apps/homepage/course-06.html) |
-
-*스마트폰 AI 실전 활용 과정도 함께 운영합니다.*
 
 ## 🧪 직접 만든 AI 웹앱 · 프로젝트
 
@@ -47,6 +31,26 @@
 | **남색 내지 강의안 레이아웃 샘플 (21쪽)** | 오산정보고·제물포문화재단 강의안을 합친 강의안 레이아웃 전체 샘플. 화면에서 바로 편집하고 PDF로 인쇄할 수 있습니다. | [열기](https://suyoung798-design.github.io/suyoung-apps/lecture-navy-sample.html) |
 
 소스 저장소: [github.com/suyoung798-design/suyoung-apps](https://github.com/suyoung798-design/suyoung-apps)
+
+## 🎓 강의 프로그램 · 강의계획서
+
+| # | 분야 | 수업 내용 | 강의계획서 |
+|:---:|---|---|---|
+| 1 | **AI 업무 전환(AX) · AI 에이전트** | 반복 업무를 진단하고 AI 에이전트를 활용해 일하는 방식을 개선합니다. | [보기](https://suyoung798-design.github.io/suyoung-apps/homepage/course-01.html) |
+| 2 | **소상공인 AI 컨설팅 · SNS 마케팅** | AI 검색 최적화(GEO)까지 포함해 고객과 AI 검색이 찾기 쉬운 매장 정보를 만듭니다. | [보기](https://suyoung798-design.github.io/suyoung-apps/homepage/course-02.html) |
+| 3 | **바이브코딩 · AI 도구 만들기** | 일상 언어로 필요한 기능을 설명하고 직접 쓸 수 있는 웹앱을 구현합니다. | [보기](https://suyoung798-design.github.io/suyoung-apps/homepage/course-03.html) |
+| 4 | **AI 이미지 · 영상 · 숏폼 제작** | 한 가지 홍보 주제를 이미지와 영상으로 확장하고 채널별 반응을 분석합니다. | [보기](https://suyoung798-design.github.io/suyoung-apps/homepage/course-04.html) |
+| 5 | **AI 윤리 · 저작권 · 팩트체크** | AI 답변의 근거를 확인하고 현장에서 책임 있게 활용하는 판단 기준을 세웁니다. | [보기](https://suyoung798-design.github.io/suyoung-apps/homepage/course-05.html) |
+| 6 | **AI 강사 양성 과정** | 학습자의 수준에 맞는 AI 수업을 기획하고 시연과 피드백으로 완성합니다. | [보기](https://suyoung798-design.github.io/suyoung-apps/homepage/course-06.html) |
+
+*스마트폰 AI 실전 활용 과정도 함께 운영합니다.*
+
+## 👤 주요 직함
+
+- **에이아이(AI) 디지털 커넥트 연구소** 대표
+- **디지털융합교육원** 지도교수 · 선임연구원
+- **한국AI윤리교육실천위원회** 용산구 지부장
+- **AI교육투데이** 기자
 
 ## 📚 저서
 
